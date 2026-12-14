@@ -1,0 +1,117 @@
+{
+  "input": "C:\\Users\\MyBook Hype AMD\\Downloads\\Tugas_Praktik_AI_Product_Web_Developer_Isma_Tiara (2).docx",
+  "fonts_by_char_count": {
+    "Arial": 9441,
+    "Arial Unicode MS": 834,
+    "Roboto Mono": 46
+  },
+  "direct_run_formatting_runs": 107,
+  "direct_paragraph_formatting_paragraphs": 96,
+  "heading_like_paragraphs_not_heading_style": [
+    {
+      "para_index": 42,
+      "text": "\u201cSimulasi tracking\u201d: merancang Pixel dan UTM untuk BelajarPas",
+      "style": "normal"
+    },
+    {
+      "para_index": 46,
+      "text": "Pengumpulan: panduan menaruh tautan hasil, lalu menulis refleksi singkat",
+      "style": "normal"
+    },
+    {
+      "para_index": 318,
+      "text": "Yang dikumpulkan",
+      "style": "normal"
+    },
+    {
+      "para_index": 319,
+      "text": "Sifat",
+      "style": "normal"
+    },
+    {
+      "para_index": 320,
+      "text": "Yang kami lihat",
+      "style": "normal"
+    },
+    {
+      "para_index": 331,
+      "text": "Hasil",
+      "style": "normal"
+    },
+    {
+      "para_index": 332,
+      "text": "Tautan atau catatan",
+      "style": "normal"
+    },
+    {
+      "para_index": 341,
+      "text": "Bagian",
+      "style": "normal"
+    },
+    {
+      "para_index": 342,
+      "text": "Bobot",
+      "style": "normal"
+    }
+  ],
+  "examples": {
+    "direct_paragraph_formatting": [
+      {
+        "para_index": 3,
+        "text": "Versi: 9 Desember 2026",
+        "style": "normal"
+      },
+      {
+        "para_index": 5,
+        "text": "",
+        "style": "normal"
+      },
+      {
+        "para_index": 6,
+        "text": "NAMA ANDA\t: ISMA TIARA ZALIANTI",
+        "style": "normal"
+      },
+      {
+        "para_index": 7,
+        "text": "EMAIL\t\t: (isi sendiri)",
+        "style": "normal"
+      },
+      {
+        "para_index": 8,
+        "text": "WHATSAPP\t: (isi sendiri)",
+        "style": "normal"
+      }
+    ],
+    "direct_run_formatting": [
+      {
+        "para_index": 3,
+        "run_text": "Versi: 9 Desember 2026",
+        "style": "normal"
+      },
+      {
+        "para_index": 14,
+        "run_text": "https://kangaviv.com",
+        "style": "normal"
+      },
+      {
+        "para_index": 15,
+        "run_text": "https://sekolahdigital.com",
+        "style": "normal"
+      },
+      {
+        "para_index": 18,
+        "run_text": "Langkah Pengerjaan:",
+        "style": "normal"
+      },
+      {
+        "para_index": 21,
+        "run_text": "Caranya: klik \u201cFile\u201d \u27a1 \u201cDownload\u201d \u27a1 \u201cMicrosoft Word (.docx)\u201d ",
+        "style": "normal"
+      }
+    ]
+  },
+  "notes": [
+    "Direct formatting is not always wrong, but it often causes inconsistent output when templates change.",
+    "Heading-like paragraphs not using Heading styles can break TOC and accessibility."
+  ]
+}
